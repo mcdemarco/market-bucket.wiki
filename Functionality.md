@@ -1,5 +1,18 @@
 Some plans for the functional design of Market Bucket:
 
+# Authentication #
+
+1. ~~Log in~~ (Wax on!)
+2. ~~Log out~~ (Wax off!)
+3. Repair loggedIn/loggedOut hide/show for the new layout.  This includes hiding or moving down the splashy stuff unless specifically requested.
+
+# UI #
+
+1. ~~Bootstrap something splashy/scrolly.~~
+2. Finish color repair: ~~footer, links,~~ hover on lists.
+3. Use background image under navbar instead of solid?
+4. Solution for the offline fontawesome issue?
+
 # List sets #
 
 1. Create the default set automatically, and open automatically if it's the only set.
@@ -9,3 +22,30 @@ Some plans for the functional design of Market Bucket:
 3. Allow the user to set a default if he has (access to) more than one set.
 4. Allow deletion/archiving of list sets by the creator.
 5. Allow de-accessing of a list set by a non-creator member.
+6. Allow public list sets (currently private).
+7. Allow changing the list set from private to public or back.
+
+# Lists #
+
+1. Create the lists in the default set automatically: now, later, archive (as channels).
+2. Display the active lists.
+2. Allow renaming of a list.
+3. Create the three default lists in a new (secondary) set automatically?
+4. Allow more than three lists?
+5. Allow archiving/deletion of lists.
+6. Deletion handling: allow mass archiving of list items on delete.
+
+# Items #
+
+1. Add an item inline.
+2. Clickable tag selection when adding.
+4. Delete (archive) an item.
+3. Edit an item: delete and repost.
+5. Permanently delete an item.
+
+# Tags #
+
+1. Store tags in channel metadata when colored or archived (active tags are available from the channel items).
+2. Allow coloring of tags.
+3. Allow copying of tags from one channel to another.  (when: upon creation? anytime?)
+
