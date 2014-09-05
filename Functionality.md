@@ -8,9 +8,11 @@ Some plans for the functional design of Market Bucket:
 
 # UI #
 
+Only low-priority remaining.
+
 1. ~~Bootstrap something splashy/scrolly.~~
 2. ~~Finish color repair: footer, links, hover on lists.~~
-3. Make it SASSy!
+3. ~~Make it SASSy!~~
 3. Use background image under navbar instead of solid?
 4. Solution for the offline fontawesome issue?
 
