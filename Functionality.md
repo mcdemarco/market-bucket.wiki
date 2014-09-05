@@ -1,5 +1,9 @@
 Some plans for the functional design of Market Bucket:
 
+# Back End #
+
+1. Write or find a generic channel editor for cleaning up messes.
+
 # Authentication #
 
 1. ~~Log in~~ (Wax on!)
