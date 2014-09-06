@@ -8,7 +8,7 @@ Some plans for the functional design of Market Bucket:
 
 1. ~~Log in~~ (Wax on!)
 2. ~~Log out~~ (Wax off!)
-3. Repair loggedIn/loggedOut hide/show for the new layout.  This includes hiding or moving down the splashy stuff unless specifically requested.
+3. ~~Repair loggedIn/loggedOut hide/show for the new layout.  This includes hiding or moving down the splashy stuff unless specifically requested.~~
 
 # UI #
 
