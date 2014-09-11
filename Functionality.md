@@ -18,6 +18,7 @@ Only low-priority remaining.
 2. ~~Finish color repair: footer, links, hover on lists.~~
 3. ~~Make it SASSy!~~
 3. ~~Use background image under navbar instead of solid~~
+3. Improve the menu in responsive size.
 4. Solution for the offline fontawesome issue?
 5. Solution for the fontawesome/glyphicons redundancy issue?
 
