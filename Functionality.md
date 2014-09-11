@@ -19,10 +19,12 @@ Only low-priority remaining.
 3. ~~Make it SASSy!~~
 3. ~~Use background image under navbar instead of solid~~
 4. Solution for the offline fontawesome issue?
+5. Solution for the fontawesome/glyphicons redundancy issue?
 
 # List sets #
 
-1. Create the default set automatically, and open automatically if it's the only set.
+1. ~~Create the default set automatically, and open automatically if it's the only set.~~
+2. Inquire instead of auto-create?
 2. Allow (re)naming of the set.
 2. Allow the user to share his existing set after the fact.
 2. Allow the user to choose a list set if he has (access to) more than one set.
@@ -34,8 +36,8 @@ Only low-priority remaining.
 
 # Lists #
 
-1. Create the lists in the default set automatically: now, later, archive (as channels).
-2. Display the active lists.
+1. ~~Create the lists in the default set automatically: now, later, archive (as channels).~~
+2. ~~Display the active lists.~~
 2. Allow renaming of a list.
 3. Create the three default lists in a new (secondary) set automatically?
 4. Allow more than three lists?
@@ -44,14 +46,18 @@ Only low-priority remaining.
 
 # Items #
 
-1. Add an item inline.
-2. Clickable tag selection when adding.
+1. ~~Add an item inline.~~
+2. ~~Clickable tag selection when adding.~~
 4. Delete (archive) an item.
 3. Edit an item: delete and repost.
+4. Move an item: delete and repost.
 5. Permanently delete an item.
 
 # Tags #
 
+0. ~~Auto-color tags~~
+1. Store tag list in channel metadata.
+1. Extract tag list and pre-populate tag sections.
 1. Store tags in channel metadata when colored or archived (active tags are available from the channel items).
 2. Allow coloring of tags.
 3. Allow copying of tags from one channel to another.  (when: upon creation? anytime?)
