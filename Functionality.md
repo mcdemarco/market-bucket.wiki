@@ -18,7 +18,7 @@ Only low-priority remaining.
 2. ~~Finish color repair: footer, links, hover on lists.~~
 3. ~~Make it SASSy!~~
 3. ~~Use background image under navbar instead of solid~~
-3. Improve the menu in responsive size.
+3. Improve the menu in responsive size. (Peter request.)
 3. Find the missing column margins on col-xs.
 4. Solution for the offline fontawesome issue?
 5. ~~Solution for the fontawesome/glyphicons redundancy issue?~~
@@ -50,11 +50,12 @@ Only low-priority remaining.
 
 1. ~~Add an item inline.~~
 2. ~~Clickable tag selection when adding.~~
-4. ~~Delete (archive) an item.~~
-3. Edit an item: delete and repost.
-4. Move an item: delete and repost.
-5. Permanently delete an item.
-6. Creator-only issues with deletion!  change to a single list with sublists as annotations?
+3. ~~Delete (archive) an item.~~
+4. Move an item: button for accessing existing move functions. (Peter request)
+5. ~~Permanently delete an item.~~
+6. Add Peter protection layer. (Peter request.)
+7. Edit an item: delete and repost.
+6. ~~Creator-only issues with deletion!  change to a single list with sublists as annotations~~
 
 # Tags #
 
