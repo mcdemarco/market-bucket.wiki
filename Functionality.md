@@ -32,7 +32,7 @@ Only low-priority remaining.
 2. Allow the user to choose a list set if he has (access to) more than one set.
 3. Allow the user to set a default if he has (access to) more than one set.
 4. Allow deletion/archiving of list sets by the creator.
-5. Allow de-accessing of a list set by a non-creator member?
+5. ~~Allow de-accessing of a list set by a non-creator member?~~
 6. Allow public list sets or a sandbox (currently private).
 7. Allow changing the list set from private to public or back.
 
@@ -52,9 +52,9 @@ Only low-priority remaining.
 1. ~~Add an item inline.~~
 2. ~~Clickable tag selection when adding.~~
 3. ~~Delete (archive) an item.~~
-4. Move an item: button for accessing existing move functions. (Peter request)
+4. ~~Move an item: button for accessing existing move functions. (Peter request)~~
 5. ~~Permanently delete an item.~~
-6. Add Peter protection layer. (Peter request.)
+6. ~~Add Peter protection layer. (Peter request.)~~
 7. Edit an item: delete and repost.
 6. ~~Creator-only issues with deletion!  change to a single list with sublists as annotations~~
 
@@ -64,6 +64,6 @@ Only low-priority remaining.
 1. Store tag list in channel metadata.
 1. Extract tag list and pre-populate tag sections.
 1. Store tags in channel metadata when colored or archived (active tags are available from the channel items).
-2. Allow coloring of tags.
+2. Allow user coloring of tags.
 3. Allow copying of tags from one channel to another.  (when: upon creation? anytime?)
 
