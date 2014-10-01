@@ -4,6 +4,7 @@ Some plans for the functional design of Market Bucket:
 
 1. Write or find a generic channel editor for cleaning up messes.
 2. ~~Convert multi-channel lists to one channel with message annotations.~~
+3. Address concurrency situation.
 
 # Authentication #
 
@@ -55,7 +56,7 @@ Only low-priority remaining.
 4. ~~Move an item: button for accessing existing move functions. (Peter request)~~
 5. ~~Permanently delete an item.~~
 6. ~~Add Peter protection layer. (Peter request.)~~
-7. Edit an item: delete and repost.
+7. ~~Edit an item: delete and repost.~~
 6. ~~Creator-only issues with deletion!  change to a single list with sublists as annotations~~
 
 # Tags #
