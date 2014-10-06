@@ -58,6 +58,7 @@ Only low-priority remaining.
 6. ~~Add Peter protection layer. (Peter request.)~~
 7. ~~Edit an item: delete and repost.~~
 6. ~~Creator-only issues with deletion!  change to a single list with sublists as annotations~~
+7. Need to check more (response pagination flag) and retrieve more items if necessary.
 
 # Tags #
 
