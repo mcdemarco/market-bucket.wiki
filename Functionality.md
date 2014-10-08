@@ -4,7 +4,8 @@ Some plans for the functional design of Market Bucket:
 
 1. Write or find a generic channel editor for cleaning up messes.
 2. ~~Convert multi-channel lists to one channel with message annotations.~~
-3. Address concurrency situation.
+2. **Refactor.**
+3. **Address concurrency situation.**
 
 # Authentication #
 
@@ -20,33 +21,35 @@ Only low-priority remaining.
 2. ~~Finish color repair: footer, links, hover on lists.~~
 3. ~~Make it SASSy!~~
 3. ~~Use background image under navbar instead of solid~~
-3. Improve the menu in responsive size. (Peter request.)
+5. ~~Solution for the fontawesome/glyphicons redundancy issue~~
+3. ~~Improve the menu in responsive size. (Peter request.)~~
 3. Find the missing column margins on col-xs.
+3. Find the overflow on the iPhone.
 4. Solution for the offline fontawesome issue?
-5. ~~Solution for the fontawesome/glyphicons redundancy issue?~~
 
 # List sets #
 
-1. Establish new default behavior: single list vs. triple list. ~~Create the default set automatically, and open automatically if it's the only set.~~
-2. Allow (re)naming of the set.
-2. ~~Allow the user to share his existing set after the fact.~~
-2. Allow the user to choose a list set if he has (access to) more than one set.
-3. Allow the user to set a default if he has (access to) more than one set.
-4. Allow deletion/archiving of list sets by the creator.
+1. ~~Allow the user to share his existing set after the fact.~~
 5. ~~Allow de-accessing of a list set by a non-creator member?~~
+1. ~~Establish new default behavior: single list vs. triple list.~~
+2. ~~Allow the user to choose a list set if he has (access to) more than one set.~~
+2. Create the default set automatically, and open automatically if it's the only set?
+2. **Allow (re)naming of the set.**
+3. Allow the user to set a default if he has (access to) more than one set.
+4. Allow deletion/archiving of list sets (by the creator?).
 6. Allow public list sets or a sandbox (currently private).
-7. Allow changing the list set from private to public or back.
+7. Allow changing the list set from private to public or back. (not possible)
 
 # Lists #
 
-1. ~~Create the lists in the default set automatically: now, later, archive (as channels).~~
-2. ~~Display the active lists.~~
-2. Internal renaming of now, later, archive.
-2. Allow renaming of a list.
+1. ~~Display the active lists.~~
+1. Create the lists in the default set automatically: now, later, archive (as channels).
+2. ~~Internal renaming of now, later, archive.~~
+2. **Allow renaming of lists.**
 3. Create the three default lists in a new (secondary) set automatically?
-4. Allow more than three lists?
-5. Allow archiving/deletion of lists.
-6. Deletion handling: allow mass archiving of list items on delete.
+4. Allow more than three lists? (partial)
+5. Allow archiving/deletion of (sub)lists.
+6. Deletion handling: allow mass archiving/moving of list items on delete.
 
 # Items #
 
@@ -55,7 +58,7 @@ Only low-priority remaining.
 3. ~~Delete (archive) an item.~~
 4. ~~Move an item: button for accessing existing move functions. (Peter request)~~
 5. ~~Permanently delete an item.~~
-6. ~~Add Peter protection layer. (Peter request.)~~
+6. ~~Add Peter protection layer (settings dropdown). (Peter request.)~~
 7. ~~Edit an item: delete and repost.~~
 6. ~~Creator-only issues with deletion!  change to a single list with sublists as annotations~~
 7. Need to check more (response pagination flag) and retrieve more items if necessary.
