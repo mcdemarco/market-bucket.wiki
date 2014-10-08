@@ -25,6 +25,7 @@ Only low-priority remaining.
 3. ~~Improve the menu in responsive size. (Peter request.)~~
 3. Find the missing column margins on col-xs.
 3. Find the overflow on the iPhone.
+4. Fix the redraw issue on the iPhone (when changing lists).
 4. Solution for the offline fontawesome issue?
 
 # List sets #
