@@ -19,4 +19,5 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 
 ## Fixes ##
 
-1. Stop menu wrap and fix other zoom issues on iPhone.
+1. In-style css for links in #sectionBlurb.
+2. Stop menu wrap and fix other zoom issues on iPhone.
