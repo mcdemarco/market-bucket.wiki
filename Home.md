@@ -12,9 +12,11 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 5. Increase allowed # of lists.
 6. Tag coloration by user.
 7. Tag storage, at least after deletion.
+8. OR on the tag filtration (Peter vague request).
 
 ## Feature or Fix? ##
 
+1. Turn the sample list into a real fake stored response.
 1. Needs pagination handling for big lists.
 2. New faviconage?
 
