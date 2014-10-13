@@ -16,6 +16,7 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 ## Feature or Fix? ##
 
 1. Needs pagination handling for big lists.
+2. New faviconage?
 
 ## Fixes ##
 
