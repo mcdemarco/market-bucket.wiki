@@ -13,14 +13,15 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 6. Tag coloration by user.
 7. Tag storage, at least after deletion.
 8. OR on the tag filtration (Peter vague request).
+9. Offline mode: http://www.html5rocks.com/en/mobile/workingoffthegrid/
 
 ## Feature or Fix? ##
 
-1. Add/edit to archive is buggy.
+1. **Add/edit to archive is buggy.**
 2. Mutex. 
-2. Turn the sample list into a real fake stored response.
+2. **Turn the sample list into a real fake stored response.**
 3. Needs pagination handling for big lists.
-4. New faviconage?
+4. New faviconage and submit to directory. 
 
 ## Fixes ##
 
