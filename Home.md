@@ -17,9 +17,9 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 
 ## Feature or Fix? ##
 
-1. **Add/edit to archive is buggy.**
+1. ~~Add/edit to archive is buggy.~~
 2. Mutex. 
-2. **Turn the sample list into a real fake stored response.**
+2. ~~Turn the sample list into a real fake stored response.~~
 3. Needs pagination handling for big lists.
 4. New faviconage and submit to directory. 
 
@@ -27,3 +27,4 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 
 1. ~~In-style css for links in #sectionBlurb.~~
 2. Stop menu wrap and fix other zoom issues on iPhone.
+3. List one settings button broken, at least after list switching, in v1.1.
