@@ -4,7 +4,7 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 
 ## Features ##
 
-1. Hidden archives/archive toggle.
+1. Hidden archives setting or archive toggle button. 
 2. Set a default list.
 3. Default to a list by passing its id into the URL.
 4. List deletion.
@@ -21,7 +21,7 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 2. Mutex / polling. 
 2. ~~Turn the sample list into a real fake stored response.~~
 3. Needs pagination handling for big lists.
-4. New faviconage and submit to directory. 
+4. New faviconage (temporary fix: green the existing iconage) and submit to directory. 
 
 ## Fixes ##
 
