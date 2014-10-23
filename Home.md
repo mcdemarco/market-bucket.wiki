@@ -18,7 +18,7 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 ## Feature or Fix? ##
 
 1. ~~Add/edit to archive is buggy.~~
-2. Mutex. 
+2. Mutex / polling. 
 2. ~~Turn the sample list into a real fake stored response.~~
 3. Needs pagination handling for big lists.
 4. New faviconage and submit to directory. 
