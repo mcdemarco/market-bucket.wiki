@@ -29,3 +29,4 @@ Yes, it ought to be in Market Bucket.  This is a big-picture version of pending 
 1. ~~In-style css for links in #sectionBlurb.~~
 2. Stop menu wrap and fix other zoom issues on iPhone.
 3. ~~List one settings button broken, at least after list switching, in v1.1.  Integrate more buttons into the fix.~~
+
